@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Produk - Mills Indonesia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <!-- NAVIGATION BAR -->
+        <nav class="navbar navbar-expand-lg bg-primary navbar-dark">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <img src="asset/logo_mills-removebg-preview.png" alt="Mills Logo" style="width:60px; height:auto; border-radius:5px;">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link fw-bold text-white" href="index.html">Beranda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-bold text-white" href="produk.html">Harga Produk</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-bold text-white" href="tentang.html">Tentang Kami</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-bold text-white" href="kontak.html">Kontak</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="bg-light border-top py-2">
+            <div class="container text-center">
+                <span class="fst-italic text-secondary small">Semangat Juang dan Performa Maksimal, Menemani Setiap Langkahmu Meraih Kemenangan Tanpa Batas™</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div id="produk-list" class="row g-4"></div>
+    </main>
+
+    <footer class="bg-primary text-white py-3 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0">&copy; 2025 MILLS INDONESIA - 24.240.0078 Zayyan Aubin Lugian</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Data produk
+      const produkData = [
+        {
+          title: 'MILLS SEPATU LARI RUNNING ENERSTRIKE ZENITH WHITE/MAGENTA/ORANGE/BLACK 9104303',
+          img: 'asset/footware.png',
+          alt: 'Sepatu 1',
+          price: 'Rp 699.000,00 IDR'
+        },
+        {
+          title: 'MILLS Sepatu Lifestyle Revolt Raze Adv Navy / White 9700716',
+          img: 'asset/kids.jpg',
+          alt: 'Sepatu 2',
+          price: 'Rp 399.000,00 IDR'
+        },
+        {
+          title: 'MILLS PASI AWAY RUNNING TANK TOP MEN WHITE 01100014',
+          img: 'asset/5355-pasi_away_running_tank_top_men.png',
+          alt: 'Sepatu 3',
+          price: 'Rp 328.000,00 IDR'
+        },
+        {
+          title: 'MILLS PASI TRAINING RUNNING T-SHIRT MEN BLUE 00100053',
+          img: 'asset/5357-pasi_trainig_running_t-shirt_men.png',
+          alt: 'Sepatu 4',
+          price: 'Rp 399.000,00 IDR'
+        },
+        {
+          title: 'MILLS PASI HOME RUNNING T-SHIRT WOMEN RED 00100015',
+          img: 'asset/pasi_home_running_t-shirt_women_d0627171-253a-49d8-91eb-3fb077fda8a9.png',
+          alt: 'Sepatu 5',
+          price: 'Rp 399.000,00 IDR'
+        },
+        {
+          title: 'Mills Sepatu Lari Running Shoes Enermax Dynaplate Morph LT Tosca /Orange/White 9104806',
+          img: 'asset/SEPATU_RUNNING-03.jpg',
+          alt: 'Sepatu 6',
+          price: 'Rp 1.349.000,00 IDR'
+        },
+        {
+          title: 'MILLS PASI TRAINING RUNNING TANK TOP WOMEN BLUE 01100067',
+          img: 'asset/women.jpg',
+          alt: 'Sepatu 7',
+          price: 'Rp 399.000,00 IDR'
+        },
+        {
+          title: 'MILLS Sepatu Lifestyle Revolt Raze Adv Olive / Black / Off White 9700717',
+          img: 'asset/pasi_training_running_tank_top_women.png',
+          alt: 'Sepatu 8',
+          price: 'Rp 399.000,00 IDR'
+        },
+        {
+          title: 'MILLS Sepatu Lifestyle Revolt Raze Adv Olive / Black / Off White 9700717',
+          img: 'asset/man.jpg',
+          alt: 'Sepatu 9',
+          price: 'Rp 399.000,00 IDR'
+        },
+        {
+          title: 'MILLS Sepatu Lifestyle Revolt Raze Adv Olive / Black / Off White 9700717',
+          img: 'asset/post.man.png',
+          alt: 'Sepatu 10',
+          price: 'Rp 399.000,00 IDR'
+        },
+        {
+          title: 'Mills Sepatu Lari Running Shoes Enermax Cushion M2 White / Pine Green / Purple 9104004',
+          img: 'asset/5329-9801103_-_navy_magenta.png',
+          alt: 'Sepatu 11',
+          price: 'Rp 599.000,00 IDR'
+        },
+        {
+          title: 'Mills Sepatu Lari Running Shoes Enermax Cushion M2 Jade / Black / Off White / Red 9104002',
+          img: 'asset/9104001_-_cool_blue_navy_white.png',
+          alt: 'Sepatu 12',
+          price: 'Rp 399.000,00 IDR'
+        }
+      ];
+
+      // Generate card produk
+      const produkList = document.getElementById('produk-list');
+      produkData.forEach((produk) => {
+        const col = document.createElement('div');
+        col.className = 'col-md-4';
+        col.innerHTML = `
+          <div class="card h-100">
+            <img src="${produk.img}" class="card-img-top img-fluid" alt="${produk.alt}">
+            <div class="card-body">
+              <h5 class="card-title">${produk.title}</h5>
+              <p class="card-text fw-bold text-primary">${produk.price}</p>
+            </div>
+          </div>
+        `;
+        produkList.appendChild(col);
+      });
+    </script>
+</body>
+
+</html>
